@@ -1,0 +1,12 @@
+#!/bin/bash
+# settings.sh — Global configuration (rename this file to settings.sh and use your own values)
+
+OAUTH_TOKEN="your yandex disk token here"
+REMOTE_FOLDER_BASE="MotionEye" # cloud folder where you uploded media from Raspberry Pi. It should exist
+
+BASE_API_URL=https://cloud-api.yandex.net/v1/disk/resources
+
+#the name of the softlink that points to output folder ( /tmp/Camera1 ). You should create the symlink using
+# ln -s /tmp/Camera1 output
+
+SYMLINK=output
